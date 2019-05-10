@@ -62,6 +62,7 @@ Enter the Class display name you decided on earlier. The class description is au
 step for each property. Otherwise, skip this and continue to the last step.*
 
 <br />
+
 ![Class PropertyDescription](https://user-images.githubusercontent.com/18646392/57522600-21d27100-7323-11e9-98b9-baaa3cccb493.png) 
 <br />
 The property name is automatically entered as display name. But enter a short description of the property and press `tab`. *Repeat this for each property*.
