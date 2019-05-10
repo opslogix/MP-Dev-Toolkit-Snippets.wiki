@@ -29,6 +29,7 @@ Then click `Templates` and `Management Pack\Operations Manager`. Select the corr
 <br />
 
 ![MP MPDisplayNameLink](https://user-images.githubusercontent.com/18646392/57522678-2b5bd900-7323-11e9-90d6-20f087d20f7f.png)
+<br />
 "Click link to create fragment for display name and description")  
 Right click the project name in the solution explorer and select `Properties`.
 On the "Management Pack" tab, click `Find or Create the Management Pack Display Name and Description` link.  
@@ -45,6 +46,7 @@ Right click the project name in the solution explorer and click `Add\New Folder`
 <br />
 
 ![AddNewItem](https://user-images.githubusercontent.com/18646392/57522560-1da65380-7323-11e9-8500-05baead9c97b.png)
+<br />
 Right click the project name again and select `Add\New Item...`. Select `Empty Management Pack Fragment` and set the fragment name to `RootFolder`. Click `Add`. The fragment is added and opened.
 
 <br />
@@ -59,6 +61,7 @@ Enter the MPID and press `tab`. Leave Root and just press `tab` again.
 <br />
 
 ![MP RootFolderDisplayName](https://user-images.githubusercontent.com/18646392/57522518-1a12cc80-7323-11e9-8532-df41bdcb5f7f.png)
+<br />
 Set the folder display name. This is shown in the Operations Console and is usually the same as the management pack display name. Press `enter` to stop editing the snippet.
 
 <br />
