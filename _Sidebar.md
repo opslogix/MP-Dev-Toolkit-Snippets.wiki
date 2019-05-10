@@ -30,7 +30,7 @@ This document describes the different parts of creating a management pack.
 + Rules
 	+ Alerting
 	+ Collection
-		+ Script
+		+ [Script](Rule.Collection.Script.html "Script")
 		+ [Windows Performance](Rule.Collection.WindowsPerformance.html "Windows Performance")
 		+ [SNMP](Rule.Collection.SNMP.html "SNMP")
 + Scripts
