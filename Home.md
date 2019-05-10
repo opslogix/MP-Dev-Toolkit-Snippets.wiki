@@ -1,6 +1,6 @@
 These documents describe a number of rules and recommendations when creating management packs. Following these rules makes the authoring much simpler and when paired with the snippets a lot of things just works.
 
-# MP Authoring Snippets Guides
+# [MP Authoring Snippet Guide](https://github.com/opslogix/MP-Dev-Toolkit-Snippets/wiki/MpAuthoringSnippetsGuides.html)
 
 ## Overview
 This document describes the different parts of creating a management pack.
