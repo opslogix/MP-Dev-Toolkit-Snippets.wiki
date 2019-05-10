@@ -14,5 +14,5 @@ This document describes the different parts of creating a management pack.
 
 <footer>
 Version: 1.0<br />
-Last updated: 2015-06-11 15:00:00<br />
+Last updated: 2019-06-10 14:10:00<br />
 </footer>
