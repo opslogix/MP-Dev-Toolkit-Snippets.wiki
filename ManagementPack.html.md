@@ -11,7 +11,8 @@
 To create a new management pack, start by launching Visual Studio.
 
 <br />
-![New Project](images/MP.NewProject.png "New Project")  
+![New Project](https://user-images.githubusercontent.com/18646392/57519416-783bb180-731b-11e9-8282-235d9b3158f4.png)
+
 Select `File` and then `New\Project`. 
 
 <br />
