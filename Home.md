@@ -1,1 +1,1 @@
-Welcome to the MP-Dev-Toolkit-Snippets wiki!
+These documents describe a number of rules and recommendations when creating management packs. Following these rules makes the authoring much simpler and when paired with the snippets a lot of things just works.
