@@ -60,6 +60,7 @@ Enter the Class display name you decided on earlier. The class description is au
 <br />
 *If you have choosen a snippet for a class with one or more properties, do the following 
 step for each property. Otherwise, skip this and continue to the last step.*
+
 <br />
 ![Class PropertyDescription](https://user-images.githubusercontent.com/18646392/57522600-21d27100-7323-11e9-98b9-baaa3cccb493.png) 
 <br />
