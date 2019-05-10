@@ -56,6 +56,7 @@ snippet`. Choose `MPAuthoring\Presentation` and select `Folder`. The snippet is 
 <br />
 
 ![MP RootFolder](https://user-images.githubusercontent.com/18646392/57522516-1a12cc80-7323-11e9-87c3-61bcf8c1a1e5.png) 
+<br />
 Enter the MPID and press `tab`. Leave Root and just press `tab` again.  
 
 <br />
