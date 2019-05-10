@@ -64,7 +64,8 @@ Set the folder display name. This is shown in the Operations Console and is usua
 <br />
 Click `Save all`.
 
-
+<br />
+<br />
 <footer>
 Version: 1.0<br />
 Last updated: 2015-06-11 15:00:00<br />
