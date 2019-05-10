@@ -6,7 +6,7 @@ These documents describe a number of rules and recommendations when creating man
 This document describes the different parts of creating a management pack.
 
 
-# Management Pack Content
+# [Management Pack Content](https://github.com/opslogix/MP-Dev-Toolkit-Snippets/wiki/content_toc.html)
 ## Overview
 
 
