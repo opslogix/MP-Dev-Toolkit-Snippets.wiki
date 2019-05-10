@@ -1,5 +1,4 @@
 # Management Pack Content
-## Overview
 
 - [Management pack types](managementpacktypes.html "Management pack types")
 - [Management pack naming](managementpacknaming.html "Management pack naming")	
