@@ -43,7 +43,7 @@ This document describes the different parts of creating a management pack.
 + [Folder](Folder.html "New Folder")
 
 
-# Management Pack Content
+# [Management Pack Content](content_toc.html) "Management Pack Content")
 ## Overview
 
 - [Management pack types](managementpacktypes.html "Management pack types")
