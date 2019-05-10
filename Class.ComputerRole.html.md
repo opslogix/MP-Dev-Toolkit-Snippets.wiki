@@ -13,23 +13,27 @@ If the project is not open in Visual Studio, open it.
 Right-click the project name in the solution explorer and choose `Add\New folder`. The name of the folder should be same as the description part of the Class ID. So if the full Class ID is `MyCompany.TestMP.3.0.ApplicationServerComputerRole.Class`, the folder would be named `ApplicationServerComputerRole`.
   
 <br />  
+
 ![AddNewItem](https://user-images.githubusercontent.com/18646392/57522560-1da65380-7323-11e9-8500-05baead9c97b.png)
 <br /> 
 Right-click the new folder and choose `Add\New Item...`.  
 In the list, select `Empty Management Pack Fragment`.  
 
 <br />  
+
 ![Class ComputerRole FragmentName](https://user-images.githubusercontent.com/18646392/57522583-2008ad80-7323-11e9-9ac6-fc815c749070.png)
 <br />
 Enter a name for the fragment. This should be the same as the folder you created before. Click `Add`. The fragment is created and opened.
   
 <br />
+
 ![Class ComputerRole Snippets](https://user-images.githubusercontent.com/18646392/57522585-2008ad80-7323-11e9-8d80-2fed98491bbd.png)
 <br />
 Right-click between the `<ManagementPackFragment>` tags and select `Insert
 snippet`. Choose `MPAuthoring\Classes\Computer Role`. Depending on how many properties the class should have, choose the corresponding Computer Role snippet. The code is inserted.
   
 <br />  
+
 ![Class ComputerRole MPID](https://user-images.githubusercontent.com/18646392/57522584-2008ad80-7323-11e9-982f-658964dd8a36.png)
 <br /> 
 Enter the MPID and press `tab`.  
@@ -47,6 +51,7 @@ Enter the name of the property and press `tab`. Choose a type for the property. 
 *Repeat this for each property.*
   
 <br />
+
 ![Class DisplayName](https://user-images.githubusercontent.com/18646392/57522587-20a14400-7323-11e9-819e-2a8fe7daa2cc.png)
 <br />
 Enter the Class display name you decided on earlier. The class description is automatically generated from the display name. Press `tab`.
