@@ -1,7 +1,4 @@
-# MP Authoring Snippets Guides
-
-## Overview
-This document describes the different parts of creating a management pack.
+# [MP Authoring Snippets Guides](MpAuthoringSnippetsGuides.html)
 
 + [New Management Pack](ManagementPack.html "New Management Pack")
 + New Class
