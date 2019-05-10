@@ -41,7 +41,6 @@
 
 
 # [Management Pack Content](content_toc.html)
-## Overview
 
 - [Management pack types](managementpacktypes.html "Management pack types")
 - [Management pack naming](managementpacknaming.html "Management pack naming")	
