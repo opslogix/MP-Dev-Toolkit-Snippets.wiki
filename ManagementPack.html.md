@@ -20,7 +20,8 @@ To create a new management pack, start by launching Visual Studio.
 Select `File` and then `New\Project`. 
 
 <br />
-![Select Template](images/MP.SelectTemplate.png "Select the correct version of Operations Manager")  
+
+![MP SelectTemplate](https://user-images.githubusercontent.com/18646392/57522519-1a12cc80-7323-11e9-8328-a36fd2c211b5.png) "Select the correct version of Operations Manager")  
 Then click `Templates` and `Management Pack\Operations Manager`. Select the correct version of Operations Manager and then enter a name for the project. This should be the MPID you decided on earlier. The solution name is updated automatically. Verify that the location is correct and that the check box â€œCreate directory for solutionâ€ is checked. Click `Ok`. The project is created.  
 
 <br />
